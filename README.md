@@ -1,6 +1,5 @@
 # PRCP-1000 — Portuguese Bank Marketing (Term Deposit Prediction)
 
-IABAC™ Certified Data Scientist Capstone Project
 
 ## Problem Statement
 
